@@ -1,0 +1,1902 @@
+[
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Using the digits 1, 2, 3, 4, 5, how many even four-digit numbers less than 4000 can be formed if each digit can be used more than once? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "150"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 0,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "If $f(x)=\\frac{x(x-1)}{2}$, then $f(x+2)$ equals: Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{(x+2)f(x+1)}{x}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 1,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Express $0.\\overline{3}+0.\\overline{2}$ as a common fraction. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac 59"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 2,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "If $a(x+2)+b(x+2)=60$ and $a+b=12$, what is the value of $x$? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "3"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 3,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Three unit circles are drawn so they are mutually tangent, as shown below.  A blue circle that is externally tangent to all three unit circles is drawn.  Finally, three red circles are drawn, so that each red circle is externally tangent to two unit circles and externally tangent to the blue circle.  Then the radius of each red circle can be expressed in the form\n\\[\\frac{a - b \\sqrt{c}}{d},\\]where $a,$ $b,$ $c,$ and $d$ are positive integers, when simplified.  Find $a + b + c + d$.\n\n[asy]\nunitsize(2 cm);\n\npair A, B, C, D, E, F, O;\nreal s = 2/sqrt(3) - 1, r = (9 - 4*sqrt(3))/33;\n\nA = 2/sqrt(3)*dir(150);\nB = 2/sqrt(3)*dir(30);\nC = 2/sqrt(3)*dir(270);\nO = (0,0);\nD = (r + s)*dir(330);\nE = (r + s)*dir(210);\nF = (r + s)*dir(90);\n\nfilldraw(Circle(O,s),blue);\nfilldraw(Circle(D,r),red);\nfilldraw(Circle(E,r),red);\nfilldraw(Circle(F,r),red);\ndraw(Circle(A,1));\ndraw(Circle(B,1));\ndraw(Circle(C,1));\n[/asy] Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "49"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 4,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Without using a calculator, compute $1003^2-997^2-1001^2+999^2$. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "8000"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 5,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "A child's wading pool contains 200 gallons of water.  If water evaporates at the rate of 0.5 gallons per day and no other water is added or removed, how many gallons of water will be in the pool after 30 days? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "185"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 6,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "For $x > 0$, find the maximum value of $f(x) = 1 - 2x - \\frac{3}{x}$ and the value of $x$ at which it occurs. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{\\sqrt{6}}{2}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 7,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "While walking on a plane surface, a traveler first headed 18 miles north, then 11 miles west, then 6 miles south and finally 6 miles east. How many miles from the starting point was the traveler after these four legs of the journey? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "13"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 8,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Find the greatest common divisor of $5616$ and $11609$. Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "13"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 9,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "At a school fundraiser, $3109 was raised. The money was shared equally among 25 charities. The amount received by each charity from the school was: Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "$124.36"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 10,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "A certain circle's area is $x$ square units, and its circumference is $y$ units. The value of $x + y$ is $80\\pi$. What is the radius of the circle, in units? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "8"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 11,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "A 16-step path is to go from $(-4,-4)$ to $(4,4)$ with each step increasing either the $x$-coordinate or the $y$-coordinate by 1. How many such paths stay outside or on the boundary of the square $-2 < x < 2$, $-2 < y < 2$ at each step? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "1698"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 12,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Let $a, b, c, d$ be real numbers such that $a + b + c + d = 10$ and $ab + ac + ad + bc + bd + cd = 20$. Find the largest possible value of $d$. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{5 + \\sqrt{105}}{2}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 13,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "A proposal will make years that end in double zeroes a leap year only if the year leaves a remainder of 200 or 600 when divided by 900. Under this proposal, how many leap years will there be that end in double zeroes between 1996 and 4096? Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "5"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 14,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Define \\[f(x) = \\frac{1}{x + \\frac{1}{x}}\\]and \\[g(x) = \\frac{1}{x - \\frac{1}{x}}.\\]Find the square of the largest real solution to the equation \\[ (g(x))^2 - (f(x))^2 = \\tfrac54.\\] Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\sqrt5"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 15,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Consider the addition problem: \\begin{tabular}{ccccc} & C & A & S & H \\\\ + & & & M & E \\\\ \\hline O & S & I & D & E \\end{tabular} where each letter represents a base-ten digit, and $C, M, O \\neq 0$. (Distinct letters are allowed to represent the same digit) How many ways are there to assign values to the letters so that the addition problem is true? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "0"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 16,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "A club has between 150 and 250 members. Every month, all the members meet up for a group activity that requires the members to be divided into seven distinct groups. If one member is unable to attend, the remaining members can still be evenly divided into the seven groups. Calculate the sum of all possible numbers of members in this club. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "2807"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 17,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "What is the probability that two people, A and B, randomly choosing their rooms among 6 different rooms in a family hotel, which has two rooms on each of the three floors, will stay in two rooms on the same floor? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{1}{5}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 18,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "A portion of the graph of $y = f(x)$ is shown in red below, where $f(x)$ is a quadratic function.  The distance between grid lines is $1$ unit.\n\nWhat is the sum of all distinct numbers $x$ such that $f(f(f(x)))=-3$ ?\n\n[asy]\n\nsize(150);\n\nreal ticklen=3;\n\nreal tickspace=2;\n\nreal ticklength=0.1cm;\n\nreal axisarrowsize=0.14cm;\n\npen axispen=black+1.3bp;\n\nreal vectorarrowsize=0.2cm;\n\nreal tickdown=-0.5;\n\nreal tickdownlength=-0.15inch;\n\nreal tickdownbase=0.3;\n\nreal wholetickdown=tickdown;\n\nvoid rr_cartesian_axes(real xleft, real xright, real ybottom, real ytop, real xstep=1, real ystep=1, bool useticks=false, bool complexplane=false, bool usegrid=true) {\n\nimport graph;\n\nreal i;\n\nif(complexplane) {\n\nlabel(\"$\\textnormal{Re}$\",(xright,0),SE);\n\nlabel(\"$\\textnormal{Im}$\",(0,ytop),NW);\n\n} else {\n\nlabel(\"$x$\",(xright+0.4,-0.5));\n\nlabel(\"$y$\",(-0.5,ytop+0.2));\n\n}\n\nylimits(ybottom,ytop);\n\nxlimits( xleft, xright);\n\nreal[] TicksArrx,TicksArry;\n\nfor(i=xleft+xstep; i<xright; i+=xstep) {\n\nif(abs(i) >0.1) {\n\nTicksArrx.push(i);\n\n}\n\n}\n\nfor(i=ybottom+ystep; i<ytop; i+=ystep) {\n\nif(abs(i) >0.1) {\n\nTicksArry.push(i);\n\n}\n\n}\n\nif(usegrid) {\n\nxaxis(BottomTop(extend=false), Ticks(\"%\", TicksArrx ,pTick=gray(0.22),extend=true),p=invisible);//,above=true);\n\nyaxis(LeftRight(extend=false),Ticks(\"%\", TicksArry ,pTick=gray(0.22),extend=true), p=invisible);//,Arrows);\n\n}\n\nif(useticks) {\n\nxequals(0, ymin=ybottom, ymax=ytop, p=axispen, Ticks(\"%\",TicksArry , pTick=black+0.8bp,Size=ticklength), above=true, Arrows(size=axisarrowsize));\n\nyequals(0, xmin=xleft, xmax=xright, p=axispen, Ticks(\"%\",TicksArrx , pTick=black+0.8bp,Size=ticklength), above=true, Arrows(size=axisarrowsize));\n\n} else {\n\nxequals(0, ymin=ybottom, ymax=ytop, p=axispen, above=true, Arrows(size=axisarrowsize));\n\nyequals(0, xmin=xleft, xmax=xright, p=axispen, above=true, Arrows(size=axisarrowsize));\n\n}\n\n};\n\nrr_cartesian_axes(-8,4,-6,6);\n\nreal f(real x) {return x^2/4+x-3;}\n\ndraw(graph(f,-8,4,operator ..), red);\n\n[/asy] Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "-8"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 19,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Given the function $f(x)=\\frac{x}{ax+b}(a≠0)$, and its graph passes through the point $(-4,4)$, and is symmetric about the line $y=-x$, find the value of $a+b$. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{3}{2}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 20,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Find $x$, where $x$ is a square number which is divisible by four, and between 39 and 80. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "64"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 21,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "For every real number $x$, let $[x]$ be the greatest integer which is less than or equal to $x$. If the postal rate for first class mail is six cents for every ounce or portion thereof, then the cost in cents of first-class postage on a letter weighing $W$ ounces is always Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "-6[-W]"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 22,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Let $S\\,$ be a set with six elements. In how many different ways can one select two not necessarily distinct subsets of $S\\,$ so that the union of the two subsets is $S\\,$? The order of selection does not matter; for example, the pair of subsets $\\{a, c\\},\\{b, c, d, e, f\\}$ represents the same selection as the pair $\\{b, c, d, e, f\\},\\{a, c\\}.$ Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "365"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 23,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "A sphere intersects the $xy$-plane in a circle centered at $(2, 3, 0)$ with radius 2. The sphere also intersects the $yz$-plane in a circle centered at $(0, 3, -8),$ with radius $r.$ Find $r.$ Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "2\\sqrt{15}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 24,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Consider a two-digit number in base 12 represented by $AB_{12}$, where $A$ and $B$ are duodecimal digits (0 to 11), and $A \\neq B$. When this number is reversed to $BA_{12}$, under what condition is a particular prime number a necessary factor of the difference $AB_{12} - BA_{12}$? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "11"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 25,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "The set containing three real numbers can be represented as $\\{a, \\frac{b}{a}, 1\\}$, and also as $\\{a^2, a+b, 0\\}$. Find the value of $a^{2009} + b^{2009}$. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "-1"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 26,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Circles $\\mathcal{C}_1, \\mathcal{C}_2,$ and $\\mathcal{C}_3$ have their centers at (0,0), (12,0), and (24,0), and have radii 1, 2, and 4, respectively. Line $t_1$ is a common internal tangent to $\\mathcal{C}_1$ and $\\mathcal{C}_2$ and has a positive slope, and line $t_2$ is a common internal tangent to $\\mathcal{C}_2$ and $\\mathcal{C}_3$ and has a negative slope. Given that lines $t_1$ and $t_2$ intersect at $(x,y),$ and that $x=p-q\\sqrt{r},$ where $p, q,$ and $r$ are positive integers and $r$ is not divisible by the square of any prime, find $p+q+r.$ Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "27"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 27,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "In the number $2 * 0 * 1 * 6 * 0 * 2 *$, each of the 6 asterisks must be replaced with any of the digits $0, 2, 4, 5, 7, 9$ (digits may be repeated) so that the resulting 12-digit number is divisible by 12. How many ways can this be done? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "5184"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 28,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "At a certain crosswalk, the pedestrian signal alternates between red and green lights, with the red light lasting for $40s$. If a pedestrian arrives at the crosswalk and encounters a red light, the probability that they need to wait at least $15s$ for the green light to appear is ______. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\dfrac{5}{8}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 29,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "How many alphabetic sequences (that is, sequences containing only letters from  $a\\cdots z$ ) of length  $2013$  have letters in alphabetic order? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\binom{2038}{25}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 30,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "The diagram shows an arc \\( PQ \\) of a circle with center \\( O \\) and radius 8. Angle \\( QOP \\) is a right angle, the point \\( M \\) is the midpoint of \\( OP \\), and \\( N \\) lies on the arc \\( PQ \\) so that \\( MN \\) is perpendicular to \\( OP \\). Which of the following is closest to the length of the perimeter of triangle \\( PNM \\)? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "19"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 31,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Let \\( f(x) = mx^2 + (2n + 1)x - m - 2 \\) (where \\( m, n \\in \\mathbb{R} \\) and \\( m \\neq 0 \\)) have at least one root in the interval \\([3, 4]\\). Find the minimum value of \\( m^2 + n^2 \\). Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "0.01"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 32,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "The diagonals of a rhombus measure 18 feet and 12 feet. What is the perimeter of the rhombus? Express your answer in simplest radical form. Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "12\\sqrt{13}\\text{ feet}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 33,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Two students are having a pie eating contest. The first student eats $\\frac{6}{7}$ of one pie. The second student eats $\\frac{3}{4}$ of one pie. How much more pie did the first student finish than the second student? Express your answer as a fraction of one pie, reduced to simplest form. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{3}{28}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 34,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Given \\(\\alpha, \\beta \\geq 0\\) and \\(\\alpha + \\beta \\leq 2\\pi\\), find the minimum value of \\(\\sin \\alpha + 2 \\cos \\beta\\). Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "-\\sqrt{5}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 35,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Consider  $\\triangle \\natural\\flat\\sharp$ .  Let  $\\flat\\sharp$ ,  $\\sharp\\natural$  and  $\\natural\\flat$  be the answers to problems  $4$ ,  $5$ , and  $6$ , respectively.  If the incircle of  $\\triangle \\natural\\flat\\sharp$  touches  $\\natural\\flat$  at  $\\odot$ , find  $\\flat\\odot$ .\n\n*Proposed by Evan Chen* Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "2.5"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 36,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Given non-zero vectors $\\overrightarrow{a}$ and $\\overrightarrow{b}$ satisfy $|\\overrightarrow{a}|=2|\\overrightarrow{b}|$, and $(\\overrightarrow{a}-\\overrightarrow{b})\\bot \\overrightarrow{b}$, then the angle between $\\overrightarrow{a}$ and $\\overrightarrow{b}$ is ______. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{\\pi}{3}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 37,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "A geometric sequence of positive integers is formed for which the first term is 3 and the fifth term is 375. What is the sixth term of the sequence? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "9375"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 38,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Compute the ordered pair of positive integers $(x,y)$ such that\n\n\\begin{align*}\nx^y+1&=y^x,\\\\\n2x^y&=y^x+7.\n\\end{align*} Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "(2,3)"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 39,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Given that $$(x+y+z)(xy+xz+yz)=18$$and that $$x^2(y+z)+y^2(x+z)+z^2(x+y)=6$$for real numbers $x$, $y$, and $z$, what is the value of $xyz$? Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "4"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 40,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Find the area of the triangle with vertices $(3,-5),$ $(-2,0),$ and $(1,-6).$ Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{15}{2}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 41,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Cars A and B simultaneously depart from locations $A$ and $B$, and travel uniformly towards each other. When car A has traveled 12 km past the midpoint of $A$ and $B$, the two cars meet. If car A departs 10 minutes later than car B, they meet exactly at the midpoint of $A$ and $B$. When car A reaches location $B$, car B is still 20 km away from location $A$. What is the distance between locations $A$ and $B$ in kilometers? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "120"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 42,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "To promote her school's annual Kite Olympics, Genevieve makes a small kite and a large kite for a bulletin board display. For her small kite, Genevieve draws the kite on a grid with the points one inch apart, as shown below.\n\n[asy]\nfor ( int x = 0; x <= 6; ++x )\n{\n\nfor ( int y = 0; y <= 7; ++y )\n\n{\n\ndot((x,y));\n\n}\n}\ndraw((0,5)--(3,7)--(6,5)--(3,0)--cycle);\n[/asy]\n\nFor the large kite she triples both the height and width of the entire grid.\n\nWhat is the number of square inches in the area of the small kite? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "21"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 43,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "In square \\( A B C D \\), \\( P \\) and \\( Q \\) are points on sides \\( C D \\) and \\( B C \\), respectively, such that \\( \\angle A P Q = 90^\\circ \\). If \\( A P = 4 \\) and \\( P Q = 3 \\), find the area of \\( A B C D \\). Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{256}{17}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 44,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "What is that largest positive integer $n$ for which $n^3+100$ is divisible by $n+10$?\n ~ pi_is_3.14\n ~ momeme Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "890"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 45,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "In a spelling bee $50\\%$ of the students were eliminated after the first round. Only $\\frac{1}{3}$ of the remaining students were still in the contest after the second round. If 24 students were still in the contest after the second round, how many students began the contest? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "144"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 46,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Three male students and two female students stand in a row. The total number of arrangements where the female students do not stand at the ends is given by what total count. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "36"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 47,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "If 15 bahs are equal to 24 rahs, and 9 rahs are equal in value to 15 yahs, how many bahs are equal in value to 1000 yahs? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "375"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 48,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "If a stack of eight quarters is exactly half an inch, how many quarters will be needed to make a stack one foot high? Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "192"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 49,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Equilateral $\\triangle DEF$ has side length $300$. Points $R$ and $S$ lie outside the plane of $\\triangle DEF$ and are on opposite sides of the plane. Furthermore, $RA=RB=RC$, and $SA=SB=SC$, and the planes containing $\\triangle RDE$ and $\\triangle SDE$ form a $150^{\\circ}$ dihedral angle. There is a point $M$ whose distance from each of $D$, $E$, $F$, $R$, and $S$ is $k$. Find $k$. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "300"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 50,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Let \\( P \\) be a regular polygon with 2006 sides. A diagonal of \\( P \\) is called good if its endpoints divide the perimeter of \\( P \\) into two parts, each having an odd number of sides of \\( P \\). The sides of \\( P \\) are also called good. Suppose \\( P \\) has been subdivided into triangles by 2003 diagonals that do not intersect at an interior point of \\( P \\). Find the maximum number of isosceles triangles that can appear in such a subdivision, where two sides of the isosceles triangles are good. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "1003"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 51,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Let $ABCDEF$ be a regular hexagon, and let $G,H,I$ be the midpoints of sides $AB,CD,EF$ respectively. If the area of $\\triangle GHI$ is $225$, what is the area of hexagon $ABCDEF$? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "600"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 52,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Given a right circular cone with a base radius of \\(1 \\, \\text{cm}\\) and a slant height of \\(3 \\, \\text{cm}\\), point \\(P\\) is on the circumference of the base. Determine the shortest distance from the vertex \\(V\\) of the cone to the shortest path from \\(P\\) back to \\(P\\). Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "1.5"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 53,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Determine the increment of the argument and the function \\( y = x^2 \\) if the argument \\( x \\) changes from 2 to 2.5. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "2.25"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 54,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "In triangle \\( \\triangle ABC \\), \\( AB = 8 \\), \\( BC = 11 \\), and \\( AC = 6 \\). The points \\( P \\) and \\( Q \\) are on \\( BC \\) such that \\( \\triangle PBA \\) and \\( \\triangle QAC \\) are each similar to \\( \\triangle ABC \\). What is the length of \\( PQ \\)? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{21}{11}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 55,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "What is the largest whole number value of $n$ that makes the following inequality true? $$\\frac13 + \\frac{n}7 < 1$$ Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "4"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 56,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Consider an isosceles triangle $T$ with base 10 and height 12. Define a sequence $\\omega_{1}, \\omega_{2}, \\ldots$ of circles such that $\\omega_{1}$ is the incircle of $T$ and $\\omega_{i+1}$ is tangent to $\\omega_{i}$ and both legs of the isosceles triangle for $i>1$. Find the total area contained in all the circles. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{180 \\pi}{13}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 57,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Fully factor the following expression: $2x^2-8$ Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "(2) (x+2) (x-2)"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 58,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Given that the polar coordinate equation of circle $C$ is $ρ=2\\cos θ$, the parametric equation of line $l$ is $\\begin{cases}x= \\frac{1}{2}+ \\frac{ \\sqrt{3}}{2}t \\\\ y= \\frac{1}{2}+ \\frac{1}{2}t\\end{cases} (t\\text{ is a parameter})$, and the polar coordinates of point $A$ are $(\\frac{ \\sqrt{2}}{2} ,\\frac{π}{4} )$, let line $l$ intersect with circle $C$ at points $P$ and $Q$.\n\n(1) Write the Cartesian coordinate equation of circle $C$;\n\n(2) Find the value of $|AP|⋅|AQ|$.\n\nBy Vieta's theorem, we get $t_{1}⋅t_{2}=- \\frac{1}{2} < 0$, and according to the geometric meaning of the parameters, we have $|AP|⋅|AQ|=|t_{1}⋅t_{2}|= \\frac{1}{2}$. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{1}{2}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 59,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Find $c,$ given that $\\lfloor c\\rfloor$ satisfies \\[2x^2 + 17x - 55 = 0\\]and $\\{ c \\} = c - \\lfloor c \\rfloor $ satisfies \\[6x^2 - 23x + 7 = 0.\\] Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "-\\tfrac{32}{3}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 60,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Let  $a$  be a real number. Find the minimum value of  $\\int_0^1 |ax-x^3|dx$ .\n\nHow many solutions (including University Mathematics )are there for the problem?\n\nAny advice would be appreciated.  :) Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "1/8"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 61,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Suppose \\(x\\) and \\(y\\) are positive real numbers such that \\(x+\\frac{1}{y}=y+\\frac{2}{x}=3\\). Compute the maximum possible value of \\(xy\\). Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "3+\\sqrt{7}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 62,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Let $\\mathbf{D}$ be the $2 \\times 2$ matrix corresponding to the dilation, centered at the origin, with scale factor 7.  Find $\\det \\mathbf{D}.$ Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "49"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 63,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "The volume of a given sphere is \\( 72\\pi \\) cubic inches. Calculate the surface area of the sphere in terms of \\( \\pi \\). Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "36\\pi 2^{2/3}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 64,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "There are 200 matches. How many ways are there to form, using all the matches, a square and (separately) an equilateral triangle? (Different ways are distinguished by the sizes of the square and the triangle). Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "16"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 65,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "In a psychiatric hospital, there is a chief doctor and many madmen. During the week, each madman bit someone once a day (possibly themselves). At the end of the week, it was found that each patient has two bites, and the chief doctor has one hundred bites. How many madmen are there in the hospital? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "20"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 66,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "What is $235_7+1324_5$? Write the answer in base $10$. Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "338"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 67,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "On a party with 99 guests, hosts Ann and Bob play a game (the hosts are not regarded as guests). There are 99 chairs arranged in a circle; initially, all guests hang around those chairs. The hosts take turns alternately. By a turn, a host orders any standing guest to sit on an unoccupied chair $c$. If some chair adjacent to $c$ is already occupied, the same host orders one guest on such chair to stand up (if both chairs adjacent to $c$ are occupied, the host chooses exactly one of them). All orders are carried out immediately. Ann makes the first move; her goal is to fulfill, after some move of hers, that at least $k$ chairs are occupied. Determine the largest $k$ for which Ann can reach the goal, regardless of Bob's play. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "34"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 68,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "The greatest integer function of $x$ is expressed as $[x]$ and is defined to be the greatest integer less than or equal to $x$. Find $[\\pi - 4]$ Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "-1"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 69,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Two parabolas have the same focus, namely the point $(3,-28).$  Their directrices are the $x$-axis and the $y$-axis, respectively.  Compute the slope of their common chord. Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "-1"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 70,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "At 3:20, what is the degree measure of the acute angle formed by the hour hand and the minute hand on a 12-hour analog clock? Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "20"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 71,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "If the sum of the squares of nonnegative real numbers $a,b,$ and $c$ is $39$, and $ab + bc + ca = 21$, then what is the sum of $a,b,$ and $c$? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "9"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 72,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Let $a$ and $b$ be the numbers obtained by rolling a pair of dice twice. The probability that the equation $x^{2}-ax+2b=0$ has two distinct real roots is $\\_\\_\\_\\_\\_\\_$. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{1}{4}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 73,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "What is the modulo $5$ remainder of the sum $1+2+3+4+5+ \\ldots + 120+121+122+123?$ Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "1"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 74,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "At the beginning of every period of British Literature, Mrs. Crabapple picks a random student to receive a crabapple as a gift, but really, as you might imagine, they are quite bitter and nasty. Given that there are 11 students in her class and her class meets four times a week, how many different sequences of crabapple recipients are possible in a week? Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "14,\\!641"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 75,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "For any real number $x$, the symbol $[x]$ represents the integer part of $x$, i.e., $[x]$ is the largest integer not exceeding $x$. For example, $[2]=2$, $[2.1]=2$, $[-2.2]=-3$. This function $[x]$ is called the \"floor function\", which has wide applications in mathematics and practical production. Given that the function $f(x) (x \\in \\mathbb{R})$ satisfies $f(x)=f(2-x)$, and when $x \\geqslant 1$, $f(x)=\\log _{2}x$, find the value of $[f(-16)]+[f(-15)]+\\ldots+[f(15)]+[f(16)]$. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "84"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 76,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Let $a_n = -n^2 + 10n + 11$, then find the value of $n$ for which the sum of the sequence $\\{a_n\\}$ from the first term to the nth term is maximized. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "11"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 77,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "While eating out, Mike and Joe each tipped their server $2$ dollars. Mike tipped $10\\%$ of his bill and Joe tipped $20\\%$ of his bill. What was the difference, in dollars between their bills? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "10"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 78,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "The smallest of nine consecutive integers is 2012. These nine integers are placed in the circles to the right. The sum of the three integers along each of the four lines is the same. If this sum is as small as possible, what is the value of $u$? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "2015"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 79,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "An electric car is charged 3 times per week for 52 weeks. The cost to charge the car each time is $0.78. What is the total cost to charge the car over these 52 weeks? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\$121.68"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 80,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Given the equations $3x+y=17,5y+z=14$ and $3x+5z=41$, what is the value of the sum $x+y+z$? Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "12"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 81,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Coach Grunt is preparing the 5-person starting lineup for his basketball team, the Grunters.  There are 12 players on the team.  Two of them, Ace and Zeppo, are league All-Stars, so they'll definitely be in the starting lineup.  How many different starting lineups are possible?  (The order of the players in a basketball lineup doesn't matter.) Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "120"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 82,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Someone bought 5 consecutive train ticket numbers, and the sum of these 5 ticket numbers is 120. What is the product of these 5 ticket numbers? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "7893600"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 83,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "For the odd function $f(x)$ defined on domain $\\mathbb{R}$ that satisfies $f(4 - x) + f(x) = 0$, given that $f(x) = 2^x$ for $-2 < x < 0$, calculate $f(\\log_2 20)$. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "-\\frac{4}{5}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 84,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Find the domain of the function $f(x) = \\tan(\\arccos(x^2)).$ Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "[-1,0) \\cup (0,1]"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 85,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Determine the coefficient of the term containing $x^3$ in the expansion of ${(1+2x)}^{5}$. (The result should be represented as a number.) Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "80"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 86,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Let $f$ be a function taking the nonnegative integers to the positive integers such that $f(0) = f(1) = 1$ and\n\\[\\frac{f(n) f(m + 1)}{f(m)} + \\frac{f(n) f(n - m)}{f(n - m - 1)} = f(n + 1)\\]for all nonnegative integers $n$ and $m,$ where $n \\ge m + 1.$\n\nFind the smallest nonnegative integer $n$ such that $f(n) > 10^6.$ Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "10"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 87,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "A conical flask contains some water. When the flask is oriented so that its base is horizontal and lies at the bottom (so that the vertex is at the top), the water is 1 inch deep. When the flask is turned upside-down, so that the vertex is at the bottom, the water is 2 inches deep. What is the height of the cone? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{1}{2}+\\frac{\\sqrt{93}}{6}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 88,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Let $E(n)$ denote the sum of the even digits of $n$. Modify $E(n)$ such that if $n$ is prime, $E(n)$ is counted as zero, and if $n$ is not prime, $E(n)$ is counted twice. Calculate $E'(1)+E'(2)+E'(3)+\\cdots+E'(200)$.\nA) 1200\nB) 1320\nC) 1360\nD) 1400\nE) 1500 Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "1360"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 89,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "In \\\\(\\triangle ABC\\\\), let the sides opposite to angles \\\\(A\\\\), \\\\(B\\\\), and \\\\(C\\\\) be \\\\(a\\\\), \\\\(b\\\\), and \\\\(c\\\\) respectively. Let vector \\\\( \\overrightarrow{m}=(\\cos A+ \\sqrt {2},\\sin A)\\\\) and vector \\\\( \\overrightarrow{n}=(-\\sin A,\\cos A)\\\\). If \\\\(| \\overrightarrow{m}+ \\overrightarrow{n}|=2\\\\),\n\\\\((1)\\\\) find the magnitude of angle \\\\(A\\\\);\n\\\\((2)\\\\) if \\\\(b=4 \\sqrt {2}\\\\) and \\\\(c= \\sqrt {2}a\\\\), find the area of \\\\(\\triangle ABC\\\\). Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "16"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 90,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "The area of one lateral face of a right pyramid with an equilateral triangular base is 75 square meters. If the slant height is 30 meters, what is the length of the side of its base, in meters? Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "5"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 91,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "How many different collections of 9 letters are there? A letter can appear multiple times in a collection. Two collections are equal if each letter appears the same number of times in both collections. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\binom{34}{9}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 92,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Two circles of radius 3 are centered at $(0,3)$ and at $(3,0)$. What is the area of the intersection of the interiors of these two circles? Express your answer in terms of $\\pi$ in its simplest form. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{9\\pi - 18}{2}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 93,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "A 1$\\%$ late charge was added to Jenna's bill on the $30^{\\text{th}}$ day past its due date. The resulting total was then increased by 1$\\%$ because she did not pay the bill in the next 30 days either. Her original bill was $\\$400$. Exactly how much is the bill now? Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "408.04"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 94,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Find all values of \\( a \\) for which the equation \\( x^{2} + 2ax = 8a \\) has two distinct integer roots. In your answer, record the product of all such values of \\( a \\), rounding to two decimal places if necessary. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "506.25"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 95,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Given the function $f(x)=2\\ln x - ax^2 + 3$,  \n(1) Discuss the monotonicity of the function $y=f(x)$;  \n(2) If there exist real numbers $m, n \\in [1, 5]$ such that $f(m)=f(n)$ holds when $n-m \\geq 2$, find the maximum value of the real number $a$. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "\\frac{\\ln 3}{4}"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 96,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Paul Erdős was one of the most prolific mathematicians of all time and was renowned for his many collaborations. The Erdős number of a mathematician is defined as follows. Erdős has an Erdős number of 0, a mathematician who has coauthored a paper with Erdős has an Erdős number of 1, a mathematician who has not coauthored a paper with Erdős, but has coauthored a paper with a mathematician with Erdős number 1 has an Erdős number of 2, etc. If no such chain exists between Erdős and another mathematician, that mathematician has an Erdős number of infinity. Of the mathematicians with a finite Erdős number (including those who are no longer alive), what is their average Erdős number according to the Erdős Number Project? If the correct answer is $X$ and you write down $A$, your team will receive $\\max (25-\\lfloor 100|X-A|\\rfloor, 0)$ points where $\\lfloor x\\rfloor$ is the largest integer less than or equal to $x$. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "4.65"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 97,
+      "original_data_source": "deepscaler"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "If $x$, $y$, and $z$ are positive numbers satisfying \\[\nx+\\frac{1}{y}=4,\\ \\ \\ y+\\frac{1}{z}=1,\\text{ and }z+\\frac{1}{x}=\\frac{7}{3},\n\\]find the value of $xyz$. Please reason step by step, and put your final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "1"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 98,
+      "original_data_source": "simplelr_math_35"
+    }
+  },
+  {
+    "data_source": "AIME",
+    "prompt": [
+      {
+        "role": "user",
+        "content": "Find all positive values of $c$ so that the inequality $x^2-6x+c<0$ has real solutions for $x$. Express your answer in interval notation. Let's think step by step and output the final answer within \\boxed{}. Let's think step by step and output the final answer in the \\boxed{}."
+      }
+    ],
+    "ability": "math",
+    "reward_model": {
+      "style": "rule",
+      "ground_truth": "(0,9)"
+    },
+    "extra_info": {
+      "split": "train",
+      "index": 99,
+      "original_data_source": "deepscaler"
+    }
+  }
+]

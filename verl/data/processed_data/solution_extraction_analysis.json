@@ -1,0 +1,70 @@
+{
+  "total_examples": 48838,
+  "extraction_methods": {
+    "boxed_pattern": 0,
+    "direct_answer": 0,
+    "cleaned_text": 990,
+    "fallback": 10
+  },
+  "solution_types": {
+    "numeric": 666,
+    "algebraic": 122,
+    "text": 212,
+    "empty": 0
+  },
+  "samples": {
+    "successful": [
+      {
+        "index": 0,
+        "original_answer": "150",
+        "extracted_solution": "150"
+      },
+      {
+        "index": 1,
+        "original_answer": "\\frac{(x+2)f(x+1)}{x}",
+        "extracted_solution": "(x+2)f(x+1){x"
+      },
+      {
+        "index": 2,
+        "original_answer": "\\frac 59",
+        "extracted_solution": "frac 59"
+      },
+      {
+        "index": 3,
+        "original_answer": "3",
+        "extracted_solution": "3"
+      },
+      {
+        "index": 4,
+        "original_answer": "49",
+        "extracted_solution": "49"
+      },
+      {
+        "index": 5,
+        "original_answer": "8000",
+        "extracted_solution": "8000"
+      },
+      {
+        "index": 6,
+        "original_answer": "185",
+        "extracted_solution": "185"
+      },
+      {
+        "index": 7,
+        "original_answer": "\\frac{\\sqrt{6}}{2}",
+        "extracted_solution": "6{2"
+      },
+      {
+        "index": 8,
+        "original_answer": "13",
+        "extracted_solution": "13"
+      },
+      {
+        "index": 9,
+        "original_answer": "13",
+        "extracted_solution": "13"
+      }
+    ],
+    "problematic": []
+  }
+}

@@ -1,0 +1,45 @@
+### model
+model_name_or_path: /models/huggingface/models/Qwen3-14B-Base
+#model_name_or_path: /models/huggingface/models/Qwen3-14B-Base
+### method
+stage: sft
+do_train: true
+finetuning_type: full
+deepspeed: examples/deepspeed/ds_z3_config.json
+flash_attn: fa2
+neat_packing: true
+
+
+### dataset
+dataset: math_sft_40k
+template: qwen
+max_samples: 100000
+# max_samples: 10
+overwrite_cache: true
+preprocessing_num_workers: 16
+cutoff_len: 16384
+
+### output
+output_dir: /saves/14b_sft/Qwen3-14B-Base/math_sft_40k/
+
+logging_steps: 1
+save_steps: 20
+plot_loss: true
+overwrite_output_dir: /saves/14b_sft/Qwen3-14B-Base/math_sft_40k/
+
+### train
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 16
+learning_rate: 1.0e-6
+num_train_epochs: 1
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+ddp_timeout: 180000000
+
+### eval
+val_size: 0.01
+per_device_eval_batch_size: 1
+eval_strategy: steps
+eval_steps: 1000
+save_only_model: true

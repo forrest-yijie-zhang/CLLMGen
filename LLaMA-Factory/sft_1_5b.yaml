@@ -1,0 +1,49 @@
+### model
+model_name_or_path: /models/huggingface/models/Qwen2.5-1.5B-Instruct
+#model_name_or_path: /models/huggingface/models/Qwen2.5-1.5B-Instruct
+### method
+stage: sft
+do_train: true
+finetuning_type: full
+deepspeed: examples/deepspeed/ds_z3_config.json
+flash_attn: fa2
+neat_packing: true
+
+
+### dataset
+#dataset: plan_cot
+# dataset: plan_cot
+dataset: plan_cot, naturalreasoning, acecode_87k, open_r1_math_50k
+template: qwen
+max_samples: 200000
+#max_samples: 100
+overwrite_cache: true
+preprocessing_num_workers: 16
+cutoff_len: 8192
+
+### output
+output_dir: saves/realrun/Qwen2.5-1.5B-Instruct/
+
+logging_steps: 1
+save_steps: 10000
+plot_loss: true
+overwrite_output_dir: saves/realrun/Qwen2.5-1.5B-Instruct/
+
+### train
+per_device_train_batch_size: 2
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-5
+num_train_epochs: 2
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+ddp_timeout: 180000000
+
+### eval
+val_size: 0.01
+per_device_eval_batch_size: 1
+eval_strategy: steps
+eval_steps: 1000
+save_only_model: true
+
+#师兄，train模型的时候能留两张卡好debug吗？

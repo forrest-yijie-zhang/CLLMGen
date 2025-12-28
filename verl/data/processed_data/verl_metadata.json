@@ -1,0 +1,28 @@
+{
+  "verl_format_info": {
+    "format_version": "1.0",
+    "description": "Math RL dataset converted to VERL format (clean data, no preprocessing)",
+    "total_examples": 48838,
+    "data_source": "AIME",
+    "ability": "math",
+    "reward_model_style": "rule"
+  },
+  "original_dataset_info": {
+    "name": "ReasoningTransferability/math_rl_48k",
+    "original_sources": {
+      "deepscaler": 40315,
+      "simplelr_math_35": 8523
+    },
+    "source_distribution": {
+      "deepscaler": "40315 (82.5%)",
+      "simplelr_math_35": "8523 (17.5%)"
+    }
+  },
+  "verl_format_schema": {
+    "data_source": "string - Name of the dataset for reward function indexing",
+    "prompt": "list[dict] - HuggingFace chat template format with role and content",
+    "ability": "string - Task category (math)",
+    "reward_model": "dict - Contains style and ground_truth for evaluation",
+    "extra_info": "dict - Additional information about the prompt"
+  }
+}

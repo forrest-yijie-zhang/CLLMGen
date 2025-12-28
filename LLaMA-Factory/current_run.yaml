@@ -1,0 +1,45 @@
+### model
+model_name_or_path: /models/huggingface/models/DeepSeek-R1-Distill-Qwen-1.5B
+#model_name_or_path: /models/huggingface/models/DeepSeek-R1-Distill-Qwen-1.5B
+### method
+stage: sft
+do_train: true
+finetuning_type: full
+deepspeed: examples/deepspeed/ds_z3_config.json
+flash_attn: fa2
+neat_packing: true
+
+
+### dataset
+#dataset: naturalreasoning, numina_math_50k, kodcode_4o, plan_cot
+# dataset: naturalreasoning, numina_math_50k, kodcode_4o, plan_cot
+dataset: naturalreasoning, numina_math_50k, kodcode_4o, plan_cot
+template: qwen
+max_samples: 100
+overwrite_cache: true
+preprocessing_num_workers: 16
+cutoff_len: 8192
+
+### output
+output_dir: saves/realrun/all_datasets/DeepSeek-R1-Distill-Qwen-1.5B/combined_datasets
+
+logging_steps: 1
+save_steps: 1000
+plot_loss: true
+overwrite_output_dir: saves/realrun/all_datasets/DeepSeek-R1-Distill-Qwen-1.5B/combined_datasets
+
+### train
+per_device_train_batch_size: 2
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-5
+num_train_epochs: 3
+lr_scheduler_type: cosine
+bf16: true
+ddp_timeout: 180000000
+
+### eval
+val_size: 0.01
+per_device_eval_batch_size: 1
+eval_strategy: steps
+eval_steps: 100
+save_only_model: true
